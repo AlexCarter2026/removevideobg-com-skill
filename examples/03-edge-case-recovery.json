@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "skill": "removevideobg-com-skill",
+  "scenario": "Fixing Jagged White Outline on Animated Transparent GIF Sticker",
+  "tool": "https://removevideobg.com/delete-video-background",
+  "input": {
+    "source": "legacy-sticker.gif",
+    "fix": "re-matte-then-palettegen-reserve-transparent-alpha-threshold-128"
+  },
+  "expectedQaOutcome": {
+    "crispEdges": true,
+    "cleanLoopDisposal": true
+  }
+}

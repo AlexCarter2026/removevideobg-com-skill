@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "skill": "removevideobg-com-skill",
+  "scenario": "10 Green-Screen Product Spins -> Despilled WebM Alpha Overlays",
+  "tool": "https://removevideobg.com/delete-video-background",
+  "input": {
+    "directory": "./green-screen-spins",
+    "despill": true,
+    "output": "vp9-yuva420p"
+  },
+  "expectedQaOutcome": {
+    "alphaVerified": true,
+    "zeroGreenFringe": true
+  }
+}
